@@ -1,0 +1,377 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5ede3;
+    color: #333;
+  }
+  
+  h1, h2, h3 {
+    margin: 0 0 15px;
+  }
+  
+  .section {
+    background: #fff8f0;
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 1000px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .visible {
+    display: block;
+  }
+  
+  /* Navbar */
+  .navbar {
+    position: sticky;
+    top: 0;
+    background: #9a6a42;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    z-index: 1000;
+  }
+  
+  .navbar .logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .navbar ul li a:hover,
+  .navbar ul li a.active {
+    color: #ffd580;
+  }
+  
+  /* Profile Section */
+  .profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  }
+  
+  .about-text ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .about-text ul li {
+    margin-bottom: 8px;
+  }
+  
+  /* Projects Section */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .project-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-height: 350px; /* Uniform height */
+    cursor: pointer;
+  }
+  
+  .project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  .project-card img {
+    width: 100%;
+    height: 200px; /* Uniform image height */
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+  
+  .project-card p {
+    flex-grow: 1;
+    text-align: center;
+    margin: 0;
+  }
+  
+  /* Contact Section */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #e8eaed;
+    min-height: 100vh;
+  }
+  
+  .container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .contact-card {
+    background: #f0f2f5;
+    border-radius: 24px;
+    padding: 48px;
+    max-width: 640px;
+    width: 100%;
+    box-shadow: 
+      20px 20px 60px rgba(200, 205, 210, 0.8),
+      -20px -20px 60px rgba(255, 255, 255, 0.9);
+  }
+  
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+  }
+  
+  .subtitle {
+    color: #666;
+    margin-bottom: 32px;
+  }
+  
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .form-input {
+    background: #e0e3e7;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 1rem;
+    color: #1a1a1a;
+    width: 100%;
+    outline: none;
+    transition: box-shadow 0.2s;
+  }
+  
+  .form-input::placeholder {
+    color: #999;
+  }
+  
+  .form-input:focus {
+    box-shadow: 0 0 0 2px #1a1a1a;
+  }
+  
+  .form-textarea {
+    min-height: 120px;
+    resize: none;
+  }
+  
+  .checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  
+  .checkbox-row input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1a1a1a;
+    cursor: pointer;
+  }
+  
+  .checkbox-row label {
+    font-size: 0.9rem;
+    color: #1a1a1a;
+    cursor: pointer;
+  }
+  
+  .checkbox-row a {
+    color: #1a1a1a;
+    text-decoration: underline;
+  }
+  
+  .checkbox-row a:hover {
+    text-decoration: none;
+  }
+  
+  .submit-btn {
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 8px;
+    transition: opacity 0.2s;
+  }
+  
+  .submit-btn:hover {
+    opacity: 0.85;
+  }
+  
+  .email-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #ddd;
+    color: #666;
+  }
+  
+  .email-icon {
+    font-size: 1rem;
+  }
+  
+  .email-section a {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+  }
+  
+  .email-section a:hover {
+    color: #1a1a1a;
+  }
+  
+  @media (max-width: 600px) {
+    .contact-card {
+      padding: 32px 24px;
+    }
+  
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+  
+    h1 {
+      font-size: 1.5rem;
+    }
+  }
+  
+  /* Modal Styles */
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+  }
+  
+  .modal.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+  }
+  
+  .modal-content img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 12px;
+  }
+  
+  .modal .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #9a6a42;
+    color: #fff;
+    margin-top: 30px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .profile-info {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .section {
+      padding: 30px 15px;
+    }
+  
+    .project-card img {
+      height: 180px;
+    }
+  }
+  

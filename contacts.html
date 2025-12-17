@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">About Me</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contacts.html" class="nav-link active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="contact-card">
+      <h1>Send a Message</h1>
+      <p class="subtitle">Please fill in the form below to get in touch with me.</p>
+
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" id="firstName" placeholder="ex. Alwin" class="form-input">
+          <input type="text" id="lastName" placeholder="ex. Gingo" class="form-input">
+        </div>
+
+        <div class="form-row">
+          <input type="email" id="email" placeholder="ex. alwin2@email.com" class="form-input">
+          <input type="tel" id="phone" placeholder="ex.09 912 345 6789" class="form-input">
+        </div>
+
+        <textarea id="message" placeholder="Type your message here..." class="form-input form-textarea"></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+
+      <div class="email-section">
+        <span class="email-icon">✉</span>
+        <a href="mailto:alwingingo@bisu.edu.ph">alwingingo@bisu.edu.ph</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
